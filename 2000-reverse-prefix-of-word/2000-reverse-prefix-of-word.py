@@ -8,7 +8,5 @@ class Solution(object):
         i=word.find(ch)
         if i==-1:
             return word
-        word=list(word)
-        word[:i+1]=word[:i+1][::-1]
-        return "".join(word)
+        return word[:i+1][::-1] + word[i+1:]
         
