@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/KT241206/Leet/tree/master/0078-subsets) |
+| [0190-reverse-bits](https://github.com/KT241206/Leet/tree/master/0190-reverse-bits) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/KT241206/Leet/tree/master/1486-xor-operation-in-an-array) |
 ## Stack
@@ -185,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/KT241206/Leet/tree/master/0589-n-ary-tree-preorder-traversal) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/KT241206/Leet/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
