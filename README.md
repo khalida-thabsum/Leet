@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/KT241206/Leet/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/KT241206/Leet/tree/master/1441-build-an-array-with-stack-operations) |
 | [2000-reverse-prefix-of-word](https://github.com/KT241206/Leet/tree/master/2000-reverse-prefix-of-word) |
+| [2390-removing-stars-from-a-string](https://github.com/KT241206/Leet/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/KT241206/Leet/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/KT241206/Leet/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/KT241206/Leet/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2390-removing-stars-from-a-string](https://github.com/KT241206/Leet/tree/master/2390-removing-stars-from-a-string) |
 | [2942-find-words-containing-character](https://github.com/KT241206/Leet/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/KT241206/Leet/tree/master/3019-number-of-changing-keys) |
 | [3794-reverse-string-prefix](https://github.com/KT241206/Leet/tree/master/3794-reverse-string-prefix) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/KT241206/Leet/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/KT241206/Leet/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/KT241206/Leet/tree/master/1929-concatenation-of-array) |
+| [2390-removing-stars-from-a-string](https://github.com/KT241206/Leet/tree/master/2390-removing-stars-from-a-string) |
 | [2974-minimum-number-game](https://github.com/KT241206/Leet/tree/master/2974-minimum-number-game) |
 ## Two Pointers
 |  |
