@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0070-climbing-stairs](https://github.com/KT241206/Leet/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KT241206/Leet/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/KT241206/Leet/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/KT241206/Leet/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/KT241206/Leet/tree/master/0058-length-of-last-word) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/KT241206/Leet/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/KT241206/Leet/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/KT241206/Leet/tree/master/0151-reverse-words-in-a-string) |
@@ -255,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/KT241206/Leet/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
