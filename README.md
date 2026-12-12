@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/KT241206/Leet/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/KT241206/Leet/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/KT241206/Leet/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/KT241206/Leet/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/KT241206/Leet/tree/master/0204-count-primes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KT241206/Leet/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KT241206/Leet/tree/master/0485-max-consecutive-ones) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/KT241206/Leet/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/KT241206/Leet/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/KT241206/Leet/tree/master/0977-squares-of-a-sorted-array) |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KT241206/Leet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/KT241206/Leet/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/KT241206/Leet/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/KT241206/Leet/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/KT241206/Leet/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/KT241206/Leet/tree/master/0151-reverse-words-in-a-string) |
