@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/KT241206/Leet/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KT241206/Leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/KT241206/Leet/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/KT241206/Leet/tree/master/0204-count-primes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KT241206/Leet/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KT241206/Leet/tree/master/0485-max-consecutive-ones) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/KT241206/Leet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/KT241206/Leet/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/KT241206/Leet/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/KT241206/Leet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/KT241206/Leet/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KT241206/Leet/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -156,11 +158,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/KT241206/Leet/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/KT241206/Leet/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/KT241206/Leet/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/KT241206/Leet/tree/master/0977-squares-of-a-sorted-array) |
@@ -241,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/KT241206/Leet/tree/master/0190-reverse-bits) |
 ## Enumeration
 |  |
@@ -285,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
