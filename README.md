@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/KT241206/Leet/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/KT241206/Leet/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/KT241206/Leet/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/KT241206/Leet/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/KT241206/Leet/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/KT241206/Leet/tree/master/0507-perfect-number) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/KT241206/Leet/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/KT241206/Leet/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
