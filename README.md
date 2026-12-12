@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/KT241206/Leet/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/KT241206/Leet/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/KT241206/Leet/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/KT241206/Leet/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/KT241206/Leet/tree/master/1486-xor-operation-in-an-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/KT241206/Leet/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/KT241206/Leet/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KT241206/Leet/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/KT241206/Leet/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/KT241206/Leet/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/KT241206/Leet/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/KT241206/Leet/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/KT241206/Leet/tree/master/1486-xor-operation-in-an-array) |
 ## Stack
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KT241206/Leet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KT241206/Leet/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/KT241206/Leet/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KT241206/Leet/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
@@ -169,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/KT241206/Leet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KT241206/Leet/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/KT241206/Leet/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/KT241206/Leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KT241206/Leet/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -271,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/KT241206/Leet/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/KT241206/Leet/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/KT241206/Leet/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/KT241206/Leet/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
