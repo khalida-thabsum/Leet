@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/KT241206/Leet/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/KT241206/Leet/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KT241206/Leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Memoization
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KT241206/Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/KT241206/Leet/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/KT241206/Leet/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/KT241206/Leet/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/KT241206/Leet/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/KT241206/Leet/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/KT241206/Leet/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/KT241206/Leet/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/KT241206/Leet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/KT241206/Leet/tree/master/0151-reverse-words-in-a-string) |
@@ -317,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KT241206/Leet/tree/master/0169-majority-element) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/KT241206/Leet/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
