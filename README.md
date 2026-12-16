@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KT241206/Leet/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/KT241206/Leet/tree/master/0022-generate-parentheses) |
+| [0064-minimum-path-sum](https://github.com/KT241206/Leet/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/KT241206/Leet/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KT241206/Leet/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Memoization
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/KT241206/Leet/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/KT241206/Leet/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/KT241206/Leet/tree/master/0049-group-anagrams) |
+| [0064-minimum-path-sum](https://github.com/KT241206/Leet/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/KT241206/Leet/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/KT241206/Leet/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/KT241206/Leet/tree/master/0084-largest-rectangle-in-histogram) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/KT241206/Leet/tree/master/0048-rotate-image) |
+| [0064-minimum-path-sum](https://github.com/KT241206/Leet/tree/master/0064-minimum-path-sum) |
 | [1672-richest-customer-wealth](https://github.com/KT241206/Leet/tree/master/1672-richest-customer-wealth) |
 ## Trie
 |  |
